@@ -22,3 +22,35 @@ body{
 .item{opacity:0;transform:translateY(20px);transition:.6s}
 .item.show{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.item{opacity:1;transform:none;transition:none}}
+.comment-box {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comment-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background-color: #1f2937;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.comment-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.saved-comment {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #93c5fd;
+}
